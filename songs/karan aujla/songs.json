@@ -2,31 +2,37 @@
   {
     "file": "Chal Wahan Jaate Hain-Arijit Singh.mp3",
     "title": "Chal Wahan Jaate Hain",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/1.jpg"
   },
   {
     "file": "Koi Si-Afsana Khan.mp3",
     "title": "Koi Si",
-    "artist": "Afsana Khan"
+    "artist": "Afsana Khan",
+    "cover": "img/2.jpg"
   },
   {
     "file": "Uska Hi Banana-Arijit Singh.mp3",
     "title": "Uska Hi Banana",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/3.jpg"
   },
   {
     "file": "Tu Hi Hai - Arjit Singh.mp3",
     "title": "Tu Hi Hai",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/4.jpg"
   },
   {
     "file": "Yeh Raatein Yeh Mausam-acoustic.mp3",
     "title": "Yeh Raatein Yeh Mausam",
-    "artist": "Acoustic Version"
+    "artist": "Acoustic Version",
+    "cover": "img/5.jpg"
   },
   {
     "file": "Dekho Na Dekho Na- Anuva Jain.mp3",
     "title": "Dekho Na Dekho Na",
-    "artist": "Anuva Jain"
+    "artist": "Anuva Jain",
+    "cover": "img/6.jpg"
   }
 ]

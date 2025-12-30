@@ -2,31 +2,37 @@
   {
     "file": "6Am Glory-Honey Singh.mp3",
     "title": "6 AM Glory",
-    "artist": "Honey Singh"
+    "artist": "Honey Singh",
+    "cover": "img/1.jpg"
   },
   {
     "file": "Jatt Mehkma-Honey,Paradox.mp3",
     "title": "Jatt Mehkma",
-    "artist": "Honey Singh, Paradox"
+    "artist": "Honey Singh, Paradox",
+    "cover": "img/2.jpg"
   },
   {
     "file": "Millionaire Glory-Honey Singh.mp3",
     "title": "Millionaire Glory",
-    "artist": "Honey Singh"
+    "artist": "Honey Singh",
+    "cover": "img/3.jpg"
   },
   {
     "file": "Fuck Them Glory-Honey,Leo Grewal.mp3",
     "title": "Fuck Them Glory",
-    "artist": "Honey Singh, Leo Grewal"
+    "artist": "Honey Singh, Leo Grewal",
+    "cover": "img/4.jpg"
   },
   {
     "file": "Chhori Glory-Honey Singh,Paradox.mp3",
     "title": "Chhori Glory",
-    "artist": "Honey Singh, Paradox"
+    "artist": "Honey Singh, Paradox",
+    "cover": "img/5.jpg"
   },
   {
     "file": "Bonita Glory-Yo Yo Honey Singh.mp3",
     "title": "Bonita Glory",
-    "artist": "Yo Yo Honey Singh"
+    "artist": "Yo Yo Honey Singh",
+    "cover": "img/6.jpg"
   }
 ]

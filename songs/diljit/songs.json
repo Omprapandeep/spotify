@@ -2,26 +2,31 @@
   {
     "file": "G.O.A.T.  - Diljit Dosanjh.mp3",
     "title": "G.O.A.T.",
-    "artist": "Diljit Dosanjh"
+    "artist": "Diljit Dosanjh",
+    "cover": "img/1.jpg"
   },
   {
     "file": "Laembadgini - Diljit Dosanjh.mp3",
     "title": "Laembadgini",
-    "artist": "Diljit Dosanjh"
+    "artist": "Diljit Dosanjh",
+    "cover": "img/2.jpg"
   },
   {
     "file": "Don -Diljit Dosanjh.mp3",
     "title": "Don",
-    "artist": "Diljit Dosanjh"
+    "artist": "Diljit Dosanjh",
+    "cover": "img/3.jpg"
   },
   {
     "file": "Sauda Khara Khara - Good Newwz.mp3",
     "title": "Sauda Khara Khara",
-    "artist": "Good Newwz"
+    "artist": "Good Newwz",
+    "cover": "img/4.jpg"
   },
   {
     "file": "Ishq Di Baajiyaan-Diljit,Shankar.mp3",
     "title": "Ishq Di Baajiyaan",
-    "artist": "Diljit, Shankar"
+    "artist": "Diljit, Shankar",
+    "cover": "img/5.jpg"
   }
 ]

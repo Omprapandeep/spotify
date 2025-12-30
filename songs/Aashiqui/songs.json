@@ -2,41 +2,49 @@
   {
     "file": "Koi Si-Afsana Khan.mp3",
     "title": "Koi Si",
-    "artist": "Afsana Khan"
+    "artist": "Afsana Khan",
+    "cover": "img/1.jpg"
   },
   {
     "file": "Dekho Na Dekho Na- Anuva Jain.mp3",
     "title": "Dekho Na Dekho Na",
-    "artist": "Anuva Jain"
+    "artist": "Anuva Jain",
+    "cover": "img/2.jpg"
   },
   {
     "file": "Meri Aashiqui-Arijit,Palak Muchhl.mp3",
     "title": "Meri Aashiqui",
-    "artist": "Arijit Singh, Palak Muchhal"
+    "artist": "Arijit Singh, Palak Muchhal",
+    "cover": "img/3.jpg"
   },
   {
     "file": "Milne Hai Mujhse Aayi-Arijti Singh.mp3",
     "title": "Milne Hai Mujhse Aayi",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/4.jpg"
   },
   {
     "file": "Sunn Raha Hai - Ankit Tiwari.mp3",
     "title": "Sunn Raha Hai",
-    "artist": "Ankit Tiwari"
+    "artist": "Ankit Tiwari",
+    "cover": "img/5.jpg"
   },
   {
     "file": "Tum Hi Ho - Arijit Singh.mp3",
     "title": "Tum Hi Ho",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/6.jpg"
   },
   {
     "file": "Bhula Dena -Mustafa Zahid.mp3",
     "title": "Bhula Dena",
-    "artist": "Mustafa Zahid"
+    "artist": "Mustafa Zahid",
+    "cover": "img/7.jpg"
   },
   {
     "file": "Aasan Nahin Yahan - Arijit Singh.mp3",
     "title": "Aasan Nahin Yahan",
-    "artist": "Arijit Singh"
+    "artist": "Arijit Singh",
+    "cover": "img/8.jpg"
   }
 ]

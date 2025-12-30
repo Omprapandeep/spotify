@@ -2,7 +2,7 @@ console.log("Music Player Loaded");
 
 /* ================= GLOBAL STATE ================= */
 let songList = [];
-let images = [];
+
 let currentIndex = 0;
 let currentFolder = "Aashiqui";
 let playlistLoaded = false;
@@ -14,31 +14,6 @@ function secondsToMinutesSeconds(seconds) {
     const m = Math.floor(seconds / 60);
     const s = Math.floor(seconds % 60);
     return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
-}
-
-/* ================= IMAGE LOGIC (RESTORED) ================= */
-async function img() {
-    try {
-        const res = await fetch("img");
-        const text = await res.text();
-
-        const div = document.createElement("div");
-        div.innerHTML = text;
-
-        const anchors = div.getElementsByTagName("a");
-        const list = [];
-
-        for (let a of anchors) {
-            if (a.href.endsWith(".jpg")) {
-                list.push(a.href);
-            }
-        }
-        return list;
-
-    } catch (err) {
-        console.error("Image load failed", err);
-        return [];
-    }
 }
 
 /* ================= MY PLAYLIST ================= */
@@ -98,7 +73,7 @@ async function loadSongs(folder) {
         currentFolder = folder;
         currentIndex = 0;
 
-        images = await img(); // 👈 image logic restored
+      
 
         const ul = document.querySelector(".songsalbum ul");
         if (!ul) return;
@@ -109,7 +84,7 @@ async function loadSongs(folder) {
             ul.innerHTML += `
             <li data-index="${i}">
                 <div class="flex">
-                    <img src="${images[i] || `songs/${folder}/cover.jpg`}">
+                    <img src="${song.cover || `songs/${folder}/cover.jpg`}">
                     <div class="albuminfo">
                         <span>${song.title}</span>
                         <span class="greyhover">${song.artist}</span>
@@ -152,7 +127,7 @@ function playmusic(index, pause = false) {
 
     if (nameEl) nameEl.innerText = song.title;
     if (artistEl) artistEl.innerText = song.artist;
-    if (imgEl) imgEl.src = images[index] || `songs/${currentFolder}/cover.jpg`;
+    if (imgEl) imgEl.src = song.cover || `songs/${currentFolder}/cover.jpg`;
 }
 
 /* ================= PLAYER CONTROLS ================= */

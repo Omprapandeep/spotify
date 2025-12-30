@@ -2,16 +2,19 @@
   {
     "file": "Tumhare Hi Rahenge-Vaeun Jain.mp3",
     "title": "Tumhare Hi Rahenge",
-    "artist": "Vaeun Jain"
+    "artist": "Vaeun Jain",
+    "cover": "img/1.jpg"
   },
   {
     "file": "Aayi Nai Stree2-Pawan Singh,Simran.mp3",
     "title": "Aayi Nai",
-    "artist": "Pawan Singh, Simran"
+    "artist": "Pawan Singh, Simran",
+    "cover": "img/2.jpg"
   },
   {
     "file": "Aaj Ki Raat Stree2-Madhubanti,Divya.mp3",
     "title": "Aaj Ki Raat",
-    "artist": "Madhubanti, Divya"
+    "artist": "Madhubanti, Divya",
+    "cover": "img/3.jpg"
   }
 ]
