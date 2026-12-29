@@ -8,6 +8,21 @@ let currentFolder = "Aashiqui";
 let playlistLoaded = false;
 const currentsong = new Audio();
 
+/* ================= LOAD PLAYER ================= */
+// NEW: loads sidebar + player only once
+async function loadPlayer() {
+    if (playlistLoaded) return;
+
+    const container = document.getElementById("om");
+    const res = await fetch("change.html");
+    container.innerHTML = await res.text();
+    await new Promise(r => setTimeout(r, 0));
+
+    setupPlayerControls();
+    setupSidebar();
+    playlistLoaded = true;
+}
+
 /* ================= UTIL ================= */
 function secondsToMinutesSeconds(seconds) {
     if (isNaN(seconds) || seconds < 0) return "00:00";
@@ -22,18 +37,9 @@ async function setupMyPlaylist() {
     const container = document.getElementById("om");
 
     btn.addEventListener("click", async () => {
+         await loadPlayer();
 
-        if (!playlistLoaded) {
-            const res = await fetch("change.html");
-            container.innerHTML = await res.text();
-            await new Promise(r => setTimeout(r, 0));
-
-            setupPlayerControls();
-            setupSidebar();
-            playlistLoaded = true;
-        }
-
-        await loadSongs(currentFolder);
+        if (!songList.length) await loadSongs(currentFolder);   // CHANGED
         document.querySelector(".left").style.left = "0";
     });
 }
@@ -55,6 +61,7 @@ async function loadAlbums() {
 
     document.querySelectorAll(".cards").forEach(card => {
         card.addEventListener("click", async () => {
+            await loadPlayer();   // NEW: load sidebar first
             await loadSongs(card.dataset.folder);
             document.querySelector(".left").style.left = "0";
         });
@@ -158,6 +165,14 @@ function setupPlayerControls() {
         document.querySelector(".seekbar-progress").style.width = percent + "%";
         document.querySelector(".timeduration").innerHTML =
             `${secondsToMinutesSeconds(currentsong.currentTime)} / ${secondsToMinutesSeconds(currentsong.duration)}`;
+    };
+        // NEW: autoplay next song
+    currentsong.onended = () => {
+        if (currentIndex < songList.length - 1) {
+            playmusic(currentIndex + 1);
+        } else {
+            play.src = "mysvgs/playbutton.svg";
+        }
     };
 
     document.querySelector(".seekbar").onclick = e => {
